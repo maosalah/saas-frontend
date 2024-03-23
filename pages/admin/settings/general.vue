@@ -38,7 +38,6 @@ const handleSettings = async () => {
 
 
   const { error } = await SettingsStore.saveSettingsGeneral(
-    "general",
     general.value
   );
 

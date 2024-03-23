@@ -28,8 +28,9 @@ const errors = ref<Errors>({});
 const handleSettings = async () => {
   processing.value = true;
   errors.value = {};
+  console.log(smtp, "smtp");
 
-  const { error } = await SettingsStore.saveSettingsSMTP(smtp.value);
+  const { error } = await SettingsStore.saveSettingsSMTP(smtp);
 
 
   errors.value = error.value?.data?.errors ?? {};
@@ -54,7 +55,7 @@ const mailEncryptionOptions = [
   </Head>
   <main class="flex flex-col space-y-6 md:space-y-4">
     <h3 class="va-h3">{{ t("settings.smtp.description") }}</h3>
-{{ smtp }}
+
     <form
       @submit.prevent="handleSettings()"
       class="flex flex-col gap-4"
@@ -93,21 +94,41 @@ const mailEncryptionOptions = [
             :label="t('settings.smtp.mail_username')"
           />
 
-          <VaInput
-            v-model="smtp.MAIL_PASSWORD"
-            class="mb-6"
-            immediate-validation
-            :error="errors?.MAIL_PASSWORD?.[0] !== undefined"
-            :error-messages="errors?.MAIL_PASSWORD?.[0]"
-            :label="t('settings.smtp.mail_password')"
-          />
 
+          <VaValue v-slot="isPasswordVisible" :default-value="false">
+            <VaInput
+            
+
+              class="w-full"
+              v-model="smtp.MAIL_PASSWORD"
+              :type="isPasswordVisible.value ? 'text' : 'password'"
+              :label="t('settings.smtp.mail_password')"
+
+              :error="errors?.MAIL_PASSWORD?.[0] !== undefined"
+              :error-messages="errors?.MAIL_PASSWORD?.[0]"
+              @click-append-inner="
+                isPasswordVisible.value = !isPasswordVisible.value
+              "
+            >
+              <template #appendInner>
+                <VaIcon
+                  :name="
+                    isPasswordVisible.value ? 'visibility_off' : 'visibility'
+                  "
+                  size="small"
+                  color="primary"
+                />
+              </template>
+            </VaInput>
+          </VaValue>
           <VaSelect
             v-model="smtp.MAIL_ENCRYPTION"
             :label="t('settings.smtp.mail_encryption')"
             :error="errors?.MAIL_ENCRYPTION?.[0] !== undefined"
             :error-messages="errors?.MAIL_ENCRYPTION?.[0]"
             immediate-validation
+            :value-by="(option) => option.value"
+
             :options="mailEncryptionOptions"
             :placeholder="t('common.select_an_option')"
           />
