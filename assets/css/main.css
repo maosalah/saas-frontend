@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.va-input-wrapper__container{
+    flex:none!important;
+}

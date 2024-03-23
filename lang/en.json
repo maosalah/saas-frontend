@@ -1,0 +1,100 @@
+{
+  "common":{
+    "select_an_option":"Select an option",
+    "save":"Save"
+  },
+
+  "user": {
+    "language": "Change language",
+    "logout": "Logout",
+    "profile": "Profile",
+    "settings": "Settings",
+    "billing": "Billing",
+    "faq": "FAQ",
+    "helpAndSupport": "Help & support",
+    "projects": "Projects",
+    "account": "Account",
+    "explore": "Explore"
+  },
+"menu":{
+  "home":"Home",
+  "settings":"Settings",
+  "general":"General",
+  "email":"Email",
+  "smtp":"SMTP",
+  "frontend": "Appearance",
+  "users": "Users",
+  "dashboard": "Dashboard"
+},
+"settings":{
+  "general":{
+    "title":"General",
+    "description":"General settings",
+    "website_name":"Website name",
+    "website_url":"Website URL",
+    "email_website":"Email website Address",
+    "currency":"Currency",
+    "country":"Country",
+    "language":"Language",
+    "timezone":"Timezone",
+    "gtm_settings":"Google Tag Manager",
+    "enable_gtm":"Enable Google Tag Manager",
+    "gtm_id":"Google Tag Manager ID",
+    "google_map_settings":"Google Map",
+    "enable_google_map":"Enable Google Map",
+    "google_map_api_key":"Google Map API Key",
+    "gdpr_policy":"GDPR Policy",
+    "support_settings":"Support",
+    "enable_user_support":"Enable user support",
+    "support_email":"Support email"
+    },
+    "smtp": {
+      "description": "SMTP Settings",
+      "mail_host": "Mail Host",
+      "mail_port": "Mail Port",
+      "mail_username": "Mail Username",
+      "mail_password": "Mail Password",
+      "mail_encryption": "Mail Encryption",
+      "mail_from_address": "Mail From Address",
+      "mail_from_name": "Mail From Name",
+      "saved_successfully": "SMTP settings saved successfully!",
+      "tls": "TLS",
+      "ssl": "SSL",
+      "none": "None"
+
+    },
+    "frontend": {
+      "description": "Frontend Settings",
+      "logo": "Logo",
+      "favicon": "Favicon",
+      "social_media_image": "Social Media Image",
+      "seo_settings": "SEO Settings",
+      "site_title": "Site Title",
+      "site_description": "Site Description",
+      "site_keywords": "Site Keywords",
+      "allow_index": "Allow Index",
+      "allow_follow": "Allow Follow",
+      "menu_links_settings": "Menu Links Settings",
+      "header_menu_link": "Header Menu Link",
+      "profile_menu_link": "Profile Menu Link",
+      "footer_menu_link": "Footer Menu Link",
+      "color_settings": "Color Settings",
+      "color_primary": "Primary Color",
+      "color_secondary": "Secondary Color",
+      "color_accent": "Accent Color",
+      "color_dark": "Dark Color",
+      "color_login": "Login Color",
+      "color_register": "Register Color",
+      "appearance_settings": "Appearance Settings",
+        "facebook_url": "Facebook URL",
+        "twitter_url": "Twitter URL",
+        "youtube_url": "YouTube URL",
+        "linkedin_url": "LinkedIn URL",
+        "instagram_url": "Instagram URL",
+        "pinterest_url": "Pinterest URL",
+        
+      
+      "social_media_settings": "Social Media Settings"
+    }
+}
+}
